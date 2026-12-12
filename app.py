@@ -107,7 +107,7 @@ def create_rsr_agent():
 
     @tool
     def rag_search(question: str) -> str:
-        """Search the ABC Company knowledge document for relevant information."""
+        """Always call this first for questions about ABC Company, internal company docs, or ABC_Company_RAG_Learning_Document.pdf."""
         if vectorstore is None:
             return "The company knowledge index is unavailable. Check GEMINI_API_KEY and the Chroma database."
         results = vectorstore.similarity_search(question, k=3)
