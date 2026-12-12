@@ -93,7 +93,7 @@ def create_rsr_agent():
             from langchain_google_genai import GoogleGenerativeAIEmbeddings
 
             base_dir = Path(__file__).resolve().parent
-            persist_directory = base_dir / "agent" / "chroma_db"
+            persist_directory = base_dir / "rag" / "chroma_db"
             vectorstore = Chroma(
                 persist_directory=str(persist_directory),
                 collection_name="abc_company",
