@@ -44,7 +44,23 @@ Open `rag/rag.ipynb`, select the virtual environment as its kernel, and run the 
 
 The RAG and agent notebooks currently use different Chroma directories: the RAG notebook writes to `rag/chroma_db/`, while the agent opens `agent/chroma_db/`. To have the agent query the index you just built, configure both notebooks to use the same `persist_directory` and collection name (`abc_company`). Keep the notebook working directory in mind when setting a relative path.
 
-## Run the Agent
+## Run the Streamlit App
+
+1. Install the dependencies:
+
+   ```powershell
+   python -m pip install -r requirements.txt
+   ```
+
+2. Start RSR:
+
+   ```powershell
+   streamlit run app.py
+   ```
+
+3. Start a session in the browser, enter a question, and keep asking questions to use the session's in-memory conversation context.
+
+## Run the Notebook Agent
 
 1. Open `agent/agent.ipynb` and select the same Python environment.
 2. Run the setup, tool definition, and agent creation cells in order.
